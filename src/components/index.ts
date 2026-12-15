@@ -1,0 +1,13 @@
+export { Hero } from './Hero';
+export { About } from './About';
+export { Experience } from './Experience';
+export { ThoughtLeadership } from './ThoughtLeadership';
+export { EGASPlatform } from './EGASPlatform';
+export { JentlCaseStudy } from './JentlCaseStudy';
+export { Skills } from './Skills';
+export { Contact } from './Contact';
+export { Footer } from './Footer';
+export { BackgroundEffects } from './BackgroundEffects';
+export { MandelbrotBackground, MandelbrotCanvas } from './MandelbrotBackground';
+export { ParticleSystem, ParticleCanvas } from './ParticleSystem';
+export { GridBackground, GridCanvas } from './GridBackground';
